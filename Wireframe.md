@@ -16,3 +16,8 @@ individual product page:
 <img width="1337" alt="Screenshot 2023-06-13 at 8 56 42 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/f2c98e86-cb53-46a2-847e-9a3289e822dc">
 <img width="1304" alt="Screenshot 2023-06-13 at 8 57 30 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/ad6b37c6-53c1-4780-80d4-24d43a35757f">
 
+cart:
+<img width="1446" alt="Screenshot 2023-06-13 at 8 25 34 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/b4159c68-0f5a-445b-82f6-240abee759d0">
+
+
+
