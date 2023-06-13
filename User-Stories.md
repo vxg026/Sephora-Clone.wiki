@@ -50,21 +50,22 @@ Welcome to the Sephora-Clone wiki!
   * As a logged in or logged out  user i am able to edit my cart by updating the quantity of products that a user decides to buy.
 
 * Remove from Cart(DELETE):
- I am also able to delete any product that I don't want to have in my cart by pressing on a link that says remove. 
+  * I am also able to delete any product that I don't want to have in my cart by pressing on a link that says remove. 
 
 ### Reviews:
 * Read Reviews(READ):
   * As a logged in or logged out user I am able to read the reviews of a product on the /products/:productId page.
-    * However, if i am logged in, I will also have access to my own reviews where I can view them.
+    * However, if i am logged in, I will also have access to my own reviews /reviews where I can view them.
  
 * Write a review (CREATE):
-  * As a logged in user I am able to create a review for a product. 
-  * If I am logged off, if I try to write a review I will be prompted to log in. 
+  * As a logged in user I am able to create a review for a product on the product's page. /product/:productId/reviews/new. 
+  * If I am logged out and try to write a review I will be prompted to log in. 
 
 * Edit a review (EDIT):
-  * As a logged in user I am able to edit my review
+  * As a logged in user I am able to edit my review by going to /reviews/review:id/edit
 
 * Delete a review (DELETE):
   * As a logged in user I am able to delete a review that I have written from the /products/:productId page.
-    * I am also able to go to /review where I can manage my reviews and delete them.
+
+    * I am also able to go to /review/review:id/delete where I can manage my reviews and delete them.
 
