@@ -9,7 +9,8 @@ home page:
 products page:
 
 ![IMG_0363](https://github.com/vxg026/Sephora-Clone/assets/123227925/8afa4839-d86c-4420-9a26-3332f9ae3b49)
-![IMG_0364](https://github.com/vxg026/Sephora-Clone/assets/123227925/125bf9b8-829e-42b3-9353-ae7d9fb29ffc)
+![IMG_0364 copy](https://github.com/vxg026/Sephora-Clone/assets/123227925/1387389b-daec-4769-94af-0776073bbb8c)
+
 
 individual product page: 
 <img width="1337" alt="Screenshot 2023-06-13 at 8 56 42 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/f2c98e86-cb53-46a2-847e-9a3289e822dc">
