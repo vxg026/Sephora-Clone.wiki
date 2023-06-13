@@ -20,4 +20,6 @@ cart:
 <img width="1446" alt="Screenshot 2023-06-13 at 8 25 34 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/b4159c68-0f5a-445b-82f6-240abee759d0">
 
 
+Manage Reviews:
+<img width="1299" alt="Screenshot 2023-06-13 at 8 56 53 AM" src="https://github.com/vxg026/Sephora-Clone/assets/123227925/4c053568-dc75-4474-bd4e-0af0425c9041">
 
