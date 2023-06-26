@@ -36,18 +36,17 @@ Welcome to the Sephora-Clone wiki!
 ### ShoppingCart
 
 * viewing cart(READ): 
-  * As a logged in or logged out user I am able to view my cart. 
+  * As a logged in user I am able to view my cart. 
 
 * Add to Cart(CREATE):
-  * As a logged in or logged out user, I am able to shop throughout the website and add to my cart. 
+  * As a logged in  user, I am able to shop throughout the website and add to my cart. If i am logged out i am only able to browse. 
     * When I'm on the / page:
       * I can add to my cart by pressing on the tile and opening up a modal that lets you add to your cart. or by clicking on the product itself, where it takes you to the product page and you are able to add to your cart.
       * When i am ready i can go to /basket and checkout the cart.
 
-* As a logged out user I am also able to shop throughout the website and add to my cart. I am unable to checkout however, When i go to /basket and press checkout I will be prompted to login or sign up.
 
 * Edit cart(EDIT):
-  * As a logged in or logged out  user i am able to edit my cart by updating the quantity of products that a user decides to buy.
+  * As a logged in user i am able to edit my cart by updating the quantity of products that a user decides to buy.
 
 * Remove from Cart(DELETE):
   * I am also able to delete any product that I don't want to have in my cart by pressing on a link that says remove. 
