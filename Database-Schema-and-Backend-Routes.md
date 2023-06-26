@@ -20,9 +20,9 @@
 * POST /api/basket/new
   * adds a new item to cart
 * PUT /api/basket/product/:productId /edit
-  * user can update the quantity of the items that they want to add to their cart.
+  *logged in user can update the quantity of the items that they want to add to their cart.
 * DELETE /api/basket/product/:productId/delete
-  * user can remove an item from basket 
+  *logged in user can remove an item from basket 
 
 ### Reviews
 * GET /api/reviews/
